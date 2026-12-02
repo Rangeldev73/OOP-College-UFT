@@ -1,4 +1,4 @@
-package ListaExtraP2.QDez;
+package ListaExtraP2.Q10;
 
 public class Fracao {
 
